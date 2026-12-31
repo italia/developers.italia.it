@@ -47,7 +47,7 @@
   <link rel="alternate" type="application/atom+xml" title="Developers Italia (en)" href="/en/news/feed.atom">
 
   
-  <link href="/dist/main.css?202612301328" rel="stylesheet">
+  <link href="/dist/main.css?202612311343" rel="stylesheet">
   
 
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
@@ -473,7 +473,7 @@
         
         <h1 class="d-inline-block">
           Panzer-Core-Framework
-          <span class="badge badge-pill badge-pill--sup bg-primary">8.0.0</span>
+          <span class="badge badge-pill badge-pill--sup bg-primary">8.0.3</span>
         </h1>
         <div class="abstract-software">
           <h2>
@@ -635,6 +635,8 @@
             
             <p> Watermark forense nascosto a matrice 64x64 su atti e pagine rasterizzate per la tracciabilità delle fughe, con tool di analisi forense offline e audit Break-Glass PIN per recupero e verifica del DEV-ID. </p>
             
+            <p> Smart Upload con coda cifrata, handshake a chiave effimera, ricevuta di consegna, gateway PHP e invio a caveau chiuso. </p>
+            
             
           </div>
           
@@ -695,7 +697,7 @@
                 Panzer-Core-Framework
                 
                 <span
-                  class="badge badge-pill badge-pill--sup bg-primary">8.0.0</span>
+                  class="badge badge-pill badge-pill--sup bg-primary">8.0.3</span>
                 
               </h2>
               <h2>
@@ -708,9 +710,9 @@
               <div class="col-5 col-sm-5 col-md-2">
                 <p>
                   <span class="label">Ultimo rilascio</span>
-                  2026-12-29
+                  2026-12-30
                   
-                  (8.0.0)
+                  (8.0.3)
                   
                 </p>
               </div>
@@ -839,7 +841,8 @@
 Il sistema risponde alle esigenze operative di Polizia Locale, Protezione Civile, Sanità territoriale e Controlli tecnici/ambientali: garantisce continuità operativa offline-first (Bunker Mode e gestione reti Lie-Fi), consultazione protetta di ordinanze, planimetrie, protocolli e atti PA tramite Visore Sandbox isolato anti-estrazione e piena rispondenza ai requisiti tecnici di riuso, sicurezza e tutela del dato secondo CAD, GDPR e NIS2.
 La sicurezza a riposo e in transito è garantita da un caveau locale cifrato (AES-GCM 256-bit via Web Crypto API) con sblocco tramite PIN (PBKDF2) o Passkey/Biometria (WebAuthn PRF), validazione forense preventiva dei file binari (DNA Check) e protezione dell’integrità della stiva locale (IndexedDB / CacheStorage).
 L’infrastruttura integra hardening anti-profiling (sterilizzazione degli errori, iniezione di rumore temporale), auto-lock per inattività, cancellazione totale di emergenza (Tabula Rasa) e bonifica attiva della memoria in RAM.
-Il framework include un SDK modulare (v2.5) e una Dashboard PA per Sync Download, monitoraggio telemetrico della cache e gestione documentale protetta. L’SDK espone un layer di osservabilità allineato al Core (download ancora da completare, progresso sync, snapshot operativo via IPC) così da pilotare qualsiasi interfaccia grafica senza polling invasivo.</p>
+Il framework include un SDK modulare (v2.5) e una Dashboard PA per Sync Download, monitoraggio telemetrico della cache e gestione documentale protetta. L’SDK espone un layer di osservabilità allineato al Core (download ancora da completare, progresso sync, snapshot operativo via IPC) così da pilotare qualsiasi interfaccia grafica senza polling invasivo.
+Lo Smart Upload conserva i verbali in uscita in una coda cifrata (IndexedDB) e li rimuove solo dopo la ricevuta del gateway. L’invio usa un handshake con chiave di sessione effimera e può proseguire a caveau chiuso tramite un accesso temporaneo alla chiave tenuto in RAM, finché il browser mantiene attivo il Service Worker.</p>
 
               </div>
             </div>
@@ -985,7 +988,7 @@ Il framework include un SDK modulare (v2.5) e una Dashboard PA per Sync Download
 
 
 
-<script src="/dist/bundle.js?202612301328"></script>
+<script src="/dist/bundle.js?202612311343"></script>
 
 
   </div>
